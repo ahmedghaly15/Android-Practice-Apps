@@ -57,6 +57,7 @@ Every project here represents a concept I wanted to understand by actually shipp
 | 05 | [🍋 Lemonade App](./Android-Practice-Apps/lemonade) | Interactive lemonade squeezing game | `Scaffold`, `TopAppBar`, multi-step state flow | ✅ Complete |
 | 06 | [✅ Tasks Complete App](./Android-Practice-Apps/TasksCompleteApp) | All tasks complete screen | `Image`, `Column`, `Text`, `fontWeight` | ✅ Complete |
 | 07 | [💡 Tip Calculator App](./Android-Practice-Apps/TipCalculator) | Tip calculator with bill splitting | `TextField`, `Switch`, State, currency formatting | ✅ Complete |
+| 08 | [💭 Affirmations App](./Android-Practice-Apps/Affirmations-App) | Scrollable list of daily affirmations with images | `LazyColumn`, `items`, `Card`, `ContentScale.Crop`, resource IDs in a data class | ✅ Complete |
 
 <sub>🟢 Complete · 🟡 In progress · 🔵 Planned</sub>
 
@@ -68,13 +69,14 @@ Every project here represents a concept I wanted to understand by actually shipp
 Android-Practice-Apps/
 ├── README.md
 └── Android-Practice-Apps/
-    ├── Birthday-Card-App/              # Standalone Gradle project
-    ├── Compose-Article-App/              # Compose article layout
-    ├── ComposeQuardantApp/               # Compose quadrant grid layout
-    ├── DiceRollerApp/                    # Dice rolling app
-    ├── lemonade/                         # Lemonade squeezing game
-    ├── TasksCompleteApp/                 # All tasks complete screen
-    └── TipCalculator/                    # Tip calculator app
+    ├── Affirmations-App/     # Scrollable affirmation list
+    ├── Birthday-Card-App/    # Standalone Gradle project
+    ├── Compose-Article-App/  # Compose article layout
+    ├── ComposeQuardantApp/   # Compose quadrant grid layout
+    ├── DiceRollerApp/        # Dice rolling app
+    ├── lemonade/             # Lemonade squeezing game
+    ├── TasksCompleteApp/     # All tasks complete screen
+    └── TipCalculator/        # Tip calculator app
 ```
 
 ---
@@ -89,7 +91,7 @@ A snapshot of where I am and where I'm heading.
 - [x] Resource management — strings, drawables, previews
 - [ ] State & recomposition — `remember`, `mutableStateOf`, state hoisting
 - [ ] Navigation — `Navigation Compose`, multi-screen flows
-- [ ] Lists & lazy layouts — `LazyColumn`, `LazyRow`, `LazyGrid`
+- [x] Lists & lazy layouts — `LazyColumn`, `LazyRow`, `LazyGrid`
 - [ ] Local persistence — `DataStore`, `Room`
 - [ ] Networking — Retrofit / Ktor, coroutines & Flow
 - [ ] Architecture — MVVM, Clean Architecture, dependency injection (Hilt)
@@ -103,7 +105,7 @@ A snapshot of where I am and where I'm heading.
 
 ![Last Commit](https://img.shields.io/github/last-commit/ahmedghaly15/Android-Practice-Apps?style=flat-square&color=7F52FF)
 ![Repo Size](https://img.shields.io/github/repo-size/ahmedghaly15/Android-Practice-Apps?style=flat-square&color=3DDC84)
-![Projects](https://img.shields.io/badge/projects-7%20%26%20counting-4285F4?style=flat-square)
+![Projects](https://img.shields.io/badge/projects-8%20%26%20counting-4285F4?style=flat-square)
 
 </div>
 
@@ -115,6 +117,6 @@ A snapshot of where I am and where I'm heading.
 
 **Built with curiosity, Kotlin, and a lot of `./gradlew build`.**
 
-<sub>Last updated: November 2026 · Continuously evolving 🚀</sub>
+<sub>Last updated: December 2026 · Continuously evolving 🚀</sub>
 
 </div>
